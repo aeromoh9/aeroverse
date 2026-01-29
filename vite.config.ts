@@ -4,7 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 import path from "path";
 
 export default defineConfig({
-  base: "/spacemindra/",
+  // base: "/spacemindra/",
 
   root: path.resolve(import.meta.dirname, "client"),
 
@@ -23,7 +23,7 @@ export default defineConfig({
   publicDir: path.resolve(import.meta.dirname, "client/public"),
 
   build: {
-    outDir: path.resolve(import.meta.dirname, "dist/public"),
+    outDir: path.resolve(import.meta.dirname, "dist"),
     emptyOutDir: true,
   },
 });
